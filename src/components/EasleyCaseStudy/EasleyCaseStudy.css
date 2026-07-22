@@ -1,0 +1,19 @@
+.case-study__metadata--four {
+  grid-template-columns: 0.75fr 0.9fr 1.5fr 1.2fr;
+}
+
+.case-study__back-label-image {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 48vw, 560px);
+  margin-top: clamp(36px, 6vw, 64px);
+  background: #1c1c1c;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 760px) {
+  .case-study__metadata--four {
+    grid-template-columns: 1fr;
+  }
+}

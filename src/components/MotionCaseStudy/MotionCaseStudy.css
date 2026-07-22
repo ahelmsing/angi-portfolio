@@ -1,0 +1,126 @@
+.motion-case-study__hero h2 {
+  max-width: 760px;
+  margin: 28px 0 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.motion-case-study__intro {
+  max-width: 720px;
+  margin: 28px 0 0;
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.75;
+}
+
+.motion-case-study__projects .case-study__section > h2 {
+  max-width: 720px;
+}
+
+.motion-video {
+  position: relative;
+  display: grid;
+  width: 100%;
+  margin-top: clamp(36px, 6vw, 64px);
+  place-items: center;
+  background: #1c1c1c;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.motion-video__sound-hint {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  padding: 64px 22px 20px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(17, 17, 17, 0.68)
+  );
+  color: rgba(255, 255, 255, 0.84);
+  font: 400 11px/1.2 system-ui, sans-serif;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 250ms cubic-bezier(0.2, 0.68, 0.24, 1);
+}
+
+.motion-video__sound-hint--visible {
+  opacity: 1;
+}
+
+.motion-video__play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  display: grid;
+  width: 64px;
+  height: 64px;
+  padding: 0 0 0 4px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 50%;
+  background: rgba(17, 17, 17, 0.58);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 20px;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition:
+    border-color 240ms cubic-bezier(0.2, 0.68, 0.24, 1),
+    background-color 240ms cubic-bezier(0.2, 0.68, 0.24, 1);
+}
+
+.motion-video__play-button:hover,
+.motion-video__play-button:focus-visible {
+  border-color: rgba(255, 255, 255, 0.95);
+  background: rgba(17, 17, 17, 0.74);
+}
+
+.motion-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(74vh, 820px);
+  object-fit: contain;
+}
+
+.motion-video--portrait,
+.motion-video--social-portrait {
+  width: min(100%, 520px);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.motion-video--portrait {
+  width: min(100%, 430px);
+}
+
+.motion-case-study__description {
+  max-width: 720px;
+  margin: 24px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 680px) {
+  .motion-video video {
+    max-height: 68vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-video__sound-hint {
+    transition-duration: 0.01ms;
+  }
+
+  .motion-video__play-button {
+    transition-duration: 0.01ms;
+  }
+}

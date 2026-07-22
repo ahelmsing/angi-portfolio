@@ -1,0 +1,151 @@
+.branding-projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2vw, 28px);
+  margin-top: clamp(32px, 5vw, 64px);
+}
+
+.branding-project-card {
+  display: flex;
+  min-width: 0;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: transparent;
+  transition:
+    border-color 280ms cubic-bezier(0.2, 0.68, 0.24, 1),
+    transform 280ms cubic-bezier(0.2, 0.68, 0.24, 1);
+}
+
+.branding-project-card:hover,
+.branding-project-card:focus-within {
+  border-color: rgba(255, 255, 255, 0.72);
+  transform: translateY(-3px);
+}
+
+.branding-project-card__media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #1c1c1c;
+  object-fit: contain;
+}
+
+.branding-project-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.branding-project-card h2 {
+  margin: 18px 0 0;
+  color: rgba(255, 255, 255, 0.95);
+  font: 400 17px/1.25 system-ui, sans-serif;
+}
+
+.branding-project-card__category {
+  margin: 9px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  font: 400 14px/1.45 system-ui, sans-serif;
+}
+
+.branding-project-card__description {
+  margin: 9px 0 0;
+  font: 400 13px/1.5 system-ui, sans-serif;
+}
+
+.branding-project-card button {
+  width: max-content;
+  margin-top: auto;
+  padding: 22px 0 0;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72);
+  font: 400 13px/1.35 system-ui, sans-serif;
+  cursor: pointer;
+  transition: color 220ms cubic-bezier(0.2, 0.68, 0.24, 1);
+}
+
+.branding-project-card button:hover,
+.branding-project-card button:focus-visible {
+  color: rgba(255, 255, 255, 0.98);
+  outline: none;
+}
+
+.branding-project-card button:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.branding-projects__expanded {
+  scroll-margin-top: clamp(28px, 4vw, 56px);
+}
+
+.branding-projects__expanded:not(:empty) {
+  margin-top: clamp(72px, 10vw, 128px);
+  padding-top: clamp(32px, 5vw, 64px);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.branding-case-study__category {
+  margin: 0 0 18px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.branding-case-study__metadata {
+  grid-template-columns: 1fr;
+}
+
+.branding-case-study__identity-system {
+  display: grid;
+  gap: clamp(56px, 9vw, 112px);
+  margin-top: clamp(36px, 6vw, 64px);
+}
+
+.branding-case-study__identity-system figure,
+.branding-case-study__presentation {
+  margin: 0;
+}
+
+.branding-case-study__identity-system img,
+.branding-case-study__presentation img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c1c1c;
+  object-fit: contain;
+}
+
+.branding-case-study__identity-system img {
+  max-height: 860px;
+}
+
+.branding-case-study__identity-system figcaption {
+  margin-top: 15px;
+  color: rgba(255, 255, 255, 0.54);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.branding-case-study__presentation {
+  margin-top: clamp(36px, 6vw, 64px);
+}
+
+@media (max-width: 760px) {
+  .branding-projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .branding-project-card,
+  .branding-project-card button {
+    transition-duration: 0.01ms;
+  }
+}

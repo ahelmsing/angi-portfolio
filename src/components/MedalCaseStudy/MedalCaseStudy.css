@@ -1,0 +1,26 @@
+.medal-case-study__hero-image {
+  margin: clamp(48px, 8vw, 88px) 0 0;
+}
+
+.medal-case-study__hero-image img,
+.medal-case-study__gallery img {
+  display: block;
+  width: 100%;
+  background: #1c1c1c;
+  object-fit: contain;
+  object-position: center;
+}
+
+.medal-case-study__hero-image img {
+  max-height: 760px;
+}
+
+.medal-case-study__gallery {
+  display: grid;
+  gap: clamp(48px, 9vw, 112px);
+  margin-top: clamp(36px, 6vw, 64px);
+}
+
+.medal-case-study__gallery img {
+  max-height: 860px;
+}

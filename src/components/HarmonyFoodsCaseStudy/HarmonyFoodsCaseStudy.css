@@ -1,0 +1,103 @@
+.harmony-case-study__category {
+  margin: 0 0 18px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.harmony-case-study .case-study__subtitle {
+  max-width: 820px;
+}
+
+.harmony-case-study__metadata {
+  grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr);
+}
+
+.harmony-case-study__live-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin-top: 34px;
+  padding: 0 22px;
+  border: 1px solid rgba(255, 255, 255, 0.54);
+  color: rgba(255, 255, 255, 0.9);
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition:
+    border-color 250ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    color 250ms cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 250ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.harmony-case-study__live-link:hover {
+  border-color: rgba(255, 255, 255, 0.92);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.harmony-case-study__live-link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.harmony-case-study__narrative > h2 {
+  margin-bottom: clamp(40px, 6vw, 72px);
+}
+
+.harmony-case-study__screens {
+  display: grid;
+  gap: clamp(56px, 9vw, 112px);
+  min-width: 0;
+}
+
+.harmony-case-study__screen {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  margin: 0;
+}
+
+.harmony-case-study__screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  object-fit: contain;
+}
+
+.harmony-case-study__screen figcaption {
+  display: flex;
+  gap: 14px;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+.harmony-case-study__screen figcaption span {
+  color: rgba(255, 255, 255, 0.38);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .harmony-case-study__metadata {
+    grid-template-columns: 1fr;
+  }
+
+  .harmony-case-study__live-link {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .harmony-case-study__live-link {
+    transition: none;
+  }
+}
